@@ -1,4 +1,4 @@
-# Maddy's LeetCode Journal — 303 Solutions Explained
+# Madhav's LeetCode Journal — 303 Solutions Explained
 
 > A guide to the code you actually submitted — with verified difficulty labels, complexity notes, and every original version.
 
